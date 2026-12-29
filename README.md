@@ -1,41 +1,17 @@
-# Thesis-in-Progress
+# Learning archive · May 2026
 
-Tianhao Wu's master's-thesis preparation and writing log.
+Six dated entries tracing my first exercises in deep learning, entropy coding and 3D representations. The posts preserve my understanding at the time, including exploratory project ideas.
 
-**Live site (once deployed):** https://tianhao1314.github.io/thesis-blog/
+[Current research website](https://tianhao1314.github.io/) · [Point cloud compression notes](https://github.com/Tianhao1314/pcc-notes)
 
-Thesis direction (set by my advisor [Xiumei Li](https://www.lms.tf.fau.de/faudir/xiumei-li/), FAU Erlangen–Nürnberg):
-**scalable, task-driven learned compression of point clouds and 3D Gaussian Splatting** for joint human–machine use.
+## Entries
 
-## What this is
-
-A working journal — not a research showcase. Daily notes on what I'm reading, what concept I worked through, what experiment I ran, where I got stuck, how I climbed out. The research showcase lives at [tianhao1314.github.io](https://tianhao1314.github.io).
-
-## Writing a new post
-
-```bash
-# 1) Create a file in _posts/. Filename convention (Chirpy requirement):
-#    YYYY-MM-DD-slug.md
-#    e.g. 2026-05-27-day2-pytorch-hello.md
-
-# 2) Front matter template:
----
-title: "Title here"
-date: 2026-05-27 20:30:00 +0200
-categories: [Foundations]   # or: Learned-compression, 3D-and-point-cloud, Paper-deep-dives, Experiments, Writing
-tags: [deep-learning, PyTorch]
-math: false                  # set to true if you use LaTeX
----
-
-# 3) Push — GitHub Actions builds and deploys automatically (~3-5 min)
-git add _posts/2026-05-27-*.md
-git commit -m "post: ..."
-git push
-```
-
-Each post ends with a short *Stuck points* section: what I got wrong today and how I corrected it.
-
-Full SOP: see the Obsidian workflow doc `40-Projects/论文过程博客 - 工作流手册.md` (private).
+1. [Learning objectives and neural network basics](_posts/2026-05-26-day1-deep-learning-foundations.md)
+2. [Tensors, autograd and training loops](_posts/2026-05-26-day2-pytorch-first-contact.md)
+3. [Diagnosing overfitting](_posts/2026-05-27-day3-hunting-for-overfitting.md)
+4. [Convolutional networks and entropy](_posts/2026-05-27-day4-cnn-mnist-and-first-look-at-entropy.md)
+5. [From cross-entropy to hyperpriors](_posts/2026-05-28-day5-stage-2-done-cross-entropy-to-hyperprior.md)
+6. [Sparse convolutions and 3D representations](_posts/2026-05-29-day6-stage-3-done-point-clouds-3dgs-and-the-thesis-gap.md)
 
 ## Stack
 

@@ -14,14 +14,12 @@ timezone: Europe/Berlin
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Thesis-in-Progress
+title: Learning archive
 
-tagline: A working log of my master's thesis — learned point-cloud / 3DGS compression
+tagline: Deep learning and 3D representations · May 2026
 
-description: >- # used by seo meta and the atom feed
-  Tianhao Wu's master's-thesis preparation and writing log: pre-reading, paper deep-dives,
-  experiments, and writing. Direction: scalable, task-driven learned compression of point
-  clouds and 3D Gaussian Splatting for joint human-machine use.
+description: >-
+  Tianhao Wu's six study notes on neural networks, entropy coding and point clouds.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
